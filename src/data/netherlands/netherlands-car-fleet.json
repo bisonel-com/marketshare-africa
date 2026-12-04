@@ -8,8 +8,8 @@
   "categorySlug": "netherlands-car-fleet",
   "family": "Vehicles",
   "device": "fleet",
-  "period": "November 2026 extract",
-  "lastUpdated": "2026-11-14",
+  "period": "December 2026 extract",
+  "lastUpdated": "2026-12-04",
   "sourceName": "RDW Open Data (m9d7-ebf2)",
   "sourceUrl": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
   "source": "rdw",
@@ -20,19 +20,19 @@
   "derivedLicenceName": "CC BY-SA 4.0",
   "derivedLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attributionNote": "Credit: RDW (Netherlands vehicle authority) open data.",
-  "aiSummary": "In RDW extract 2026-11-14, Volkswagen led netherlands car fleet by brand in Netherlands at 9.04% (share of registered passenger cars (fleet)). Peugeot ranked second at 4.97%, followed by Toyota at 4.91%.",
+  "aiSummary": "In RDW extract 2026-12-04, Volkswagen led netherlands car fleet by brand in Netherlands at 9.04% (share of registered passenger cars (fleet)). Peugeot ranked second at 4.96%, followed by Toyota at 4.92%.",
   "faqs": [
     {
       "question": "Which item leads netherlands car fleet by brand in Netherlands?",
-      "answer": "Volkswagen leads at 9.04% in RDW extract 2026-11-14 (share of registered passenger cars (fleet)). Source: https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2."
+      "answer": "Volkswagen leads at 9.04% in RDW extract 2026-12-04 (share of registered passenger cars (fleet)). Source: https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2."
     },
     {
       "question": "What does the share of registered passenger cars (fleet) metric mean?",
-      "answer": "Figures are share of registered passenger cars (fleet) from the cited source for RDW extract 2026-11-14. They are not invented estimates."
+      "answer": "Figures are share of registered passenger cars (fleet) from the cited source for RDW extract 2026-12-04. They are not invented estimates."
     },
     {
       "question": "What are the top three for netherlands car fleet by brand in Netherlands?",
-      "answer": "Volkswagen (9.04%), Peugeot (4.97%), Toyota (4.91%) in RDW extract 2026-11-14."
+      "answer": "Volkswagen (9.04%), Peugeot (4.96%), Toyota (4.92%) in RDW extract 2026-12-04."
     }
   ],
   "rankings": [
@@ -46,35 +46,35 @@
     {
       "rank": 2,
       "brand": "Peugeot",
-      "sharePercent": 4.97,
+      "sharePercent": 4.96,
       "yoyChange": null,
       "highlight": false
     },
     {
       "rank": 3,
       "brand": "Toyota",
-      "sharePercent": 4.91,
+      "sharePercent": 4.92,
       "yoyChange": null,
       "highlight": false
     },
     {
       "rank": 4,
       "brand": "Ford",
-      "sharePercent": 4.8,
+      "sharePercent": 4.79,
       "yoyChange": null,
       "highlight": false
     },
     {
       "rank": 5,
       "brand": "Renault",
-      "sharePercent": 4.77,
+      "sharePercent": 4.76,
       "yoyChange": null,
       "highlight": false
     },
     {
       "rank": 6,
       "brand": "Opel",
-      "sharePercent": 4.37,
+      "sharePercent": 4.35,
       "yoyChange": null,
       "highlight": false
     },
@@ -88,14 +88,14 @@
     {
       "rank": 8,
       "brand": "Bmw",
-      "sharePercent": 3.72,
+      "sharePercent": 3.73,
       "yoyChange": null,
       "highlight": false
     },
     {
       "rank": 9,
       "brand": "Kia",
-      "sharePercent": 3.07,
+      "sharePercent": 3.08,
       "yoyChange": null,
       "highlight": false
     },

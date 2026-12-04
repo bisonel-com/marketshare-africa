@@ -9,7 +9,7 @@
   "family": "iOS versions",
   "device": "mobile",
   "period": "October 2026",
-  "lastUpdated": "2026-11-14",
+  "lastUpdated": "2026-12-04",
   "sourceName": "Statcounter Global Stats",
   "sourceUrl": "https://gs.statcounter.com/ios-version-market-share/mobile/nigeria",
   "source": "statcounter",
@@ -59,15 +59,15 @@
     },
     {
       "rank": 4,
-      "brand": "iOS 15.8",
-      "sharePercent": 6.59,
+      "brand": "iOS 27.0",
+      "sharePercent": 8.86,
       "yoyChange": null,
       "highlight": false
     },
     {
       "rank": 5,
-      "brand": "iOS 27",
-      "sharePercent": 5.21,
+      "brand": "iOS 15.8",
+      "sharePercent": 6.59,
       "yoyChange": null,
       "highlight": false
     },
@@ -87,22 +87,22 @@
     },
     {
       "rank": 8,
-      "brand": "iOS 27.0",
-      "sharePercent": 3.65,
-      "yoyChange": null,
-      "highlight": false
-    },
-    {
-      "rank": 9,
       "brand": "iOS 18.5",
       "sharePercent": 3.3,
       "yoyChange": null,
       "highlight": false
     },
     {
-      "rank": 10,
+      "rank": 9,
       "brand": "iOS 26.3",
       "sharePercent": 3.25,
+      "yoyChange": null,
+      "highlight": false
+    },
+    {
+      "rank": 10,
+      "brand": "iOS 18.6",
+      "sharePercent": 2.87,
       "yoyChange": null,
       "highlight": false
     }

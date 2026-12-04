@@ -9,7 +9,7 @@
   "family": "iOS versions",
   "device": "mobile",
   "period": "October 2026",
-  "lastUpdated": "2026-11-14",
+  "lastUpdated": "2026-12-04",
   "sourceName": "Statcounter Global Stats",
   "sourceUrl": "https://gs.statcounter.com/ios-version-market-share/mobile/indonesia",
   "source": "statcounter",
@@ -59,8 +59,8 @@
     },
     {
       "rank": 4,
-      "brand": "iOS 27",
-      "sharePercent": 7.11,
+      "brand": "iOS 27.0",
+      "sharePercent": 10.34,
       "yoyChange": null,
       "highlight": false
     },
@@ -94,15 +94,15 @@
     },
     {
       "rank": 9,
-      "brand": "iOS 27.0",
-      "sharePercent": 3.23,
+      "brand": "iOS 26.4",
+      "sharePercent": 2.82,
       "yoyChange": null,
       "highlight": false
     },
     {
       "rank": 10,
-      "brand": "iOS 26.4",
-      "sharePercent": 2.82,
+      "brand": "iOS 18.3",
+      "sharePercent": 2.43,
       "yoyChange": null,
       "highlight": false
     }

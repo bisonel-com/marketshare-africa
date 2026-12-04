@@ -9,7 +9,7 @@
   "family": "iOS versions",
   "device": "tablet",
   "period": "October 2026",
-  "lastUpdated": "2026-11-14",
+  "lastUpdated": "2026-12-04",
   "sourceName": "Statcounter Global Stats",
   "sourceUrl": "https://gs.statcounter.com/ios-version-market-share/tablet/kenya",
   "source": "statcounter",
@@ -60,7 +60,7 @@
     {
       "rank": 4,
       "brand": "iOS 27.0",
-      "sharePercent": 5.83,
+      "sharePercent": 6.46,
       "yoyChange": null,
       "highlight": false
     },

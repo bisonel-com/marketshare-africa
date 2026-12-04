@@ -9,7 +9,7 @@
   "family": "iOS versions",
   "device": "tablet",
   "period": "October 2026",
-  "lastUpdated": "2026-11-14",
+  "lastUpdated": "2026-12-04",
   "sourceName": "Statcounter Global Stats",
   "sourceUrl": "https://gs.statcounter.com/ios-version-market-share/tablet/turkey",
   "source": "statcounter",
@@ -20,7 +20,7 @@
   "derivedLicenceName": "CC BY-SA 4.0",
   "derivedLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attributionNote": "",
-  "aiSummary": "In October 2026, iOS 26.6 led ios versions (tablet) in Turkey at 36.69% (market share of tracked page views / usage). iOS 27.0 ranked second at 12.49%, followed by iOS 26.5 at 8.41%.",
+  "aiSummary": "In October 2026, iOS 26.6 led ios versions (tablet) in Turkey at 36.69% (market share of tracked page views / usage). iOS 27.0 ranked second at 13.92%, followed by iOS 26.5 at 8.41%.",
   "faqs": [
     {
       "question": "Which item leads ios versions (tablet) in Turkey?",
@@ -32,7 +32,7 @@
     },
     {
       "question": "What are the top three for ios versions (tablet) in Turkey?",
-      "answer": "iOS 26.6 (36.69%), iOS 27.0 (12.49%), iOS 26.5 (8.41%) in October 2026."
+      "answer": "iOS 26.6 (36.69%), iOS 27.0 (13.92%), iOS 26.5 (8.41%) in October 2026."
     }
   ],
   "rankings": [
@@ -46,7 +46,7 @@
     {
       "rank": 2,
       "brand": "iOS 27.0",
-      "sharePercent": 12.49,
+      "sharePercent": 13.92,
       "yoyChange": null,
       "highlight": false
     },

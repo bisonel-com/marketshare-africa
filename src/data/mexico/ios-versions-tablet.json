@@ -9,7 +9,7 @@
   "family": "iOS versions",
   "device": "tablet",
   "period": "October 2026",
-  "lastUpdated": "2026-11-14",
+  "lastUpdated": "2026-12-04",
   "sourceName": "Statcounter Global Stats",
   "sourceUrl": "https://gs.statcounter.com/ios-version-market-share/tablet/mexico",
   "source": "statcounter",
@@ -20,7 +20,7 @@
   "derivedLicenceName": "CC BY-SA 4.0",
   "derivedLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attributionNote": "",
-  "aiSummary": "In October 2026, iOS 26.6 led ios versions (tablet) in Mexico at 35.64% (market share of tracked page views / usage). iOS 18.7 ranked second at 13.35%, followed by iOS 27.0 at 9.36%.",
+  "aiSummary": "In October 2026, iOS 26.6 led ios versions (tablet) in Mexico at 35.64% (market share of tracked page views / usage). iOS 18.7 ranked second at 13.35%, followed by iOS 27.0 at 12.06%.",
   "faqs": [
     {
       "question": "Which item leads ios versions (tablet) in Mexico?",
@@ -32,7 +32,7 @@
     },
     {
       "question": "What are the top three for ios versions (tablet) in Mexico?",
-      "answer": "iOS 26.6 (35.64%), iOS 18.7 (13.35%), iOS 27.0 (9.36%) in October 2026."
+      "answer": "iOS 26.6 (35.64%), iOS 18.7 (13.35%), iOS 27.0 (12.06%) in October 2026."
     }
   ],
   "rankings": [
@@ -53,7 +53,7 @@
     {
       "rank": 3,
       "brand": "iOS 27.0",
-      "sharePercent": 9.36,
+      "sharePercent": 12.06,
       "yoyChange": null,
       "highlight": false
     },
@@ -94,15 +94,15 @@
     },
     {
       "rank": 9,
-      "brand": "iOS 27",
-      "sharePercent": 2.7,
+      "brand": "iOS 10.3",
+      "sharePercent": 2.08,
       "yoyChange": null,
       "highlight": false
     },
     {
       "rank": 10,
-      "brand": "iOS 10.3",
-      "sharePercent": 2.08,
+      "brand": "iOS 16.3",
+      "sharePercent": 1.98,
       "yoyChange": null,
       "highlight": false
     }

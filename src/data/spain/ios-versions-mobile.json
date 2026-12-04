@@ -9,7 +9,7 @@
   "family": "iOS versions",
   "device": "mobile",
   "period": "October 2026",
-  "lastUpdated": "2026-11-14",
+  "lastUpdated": "2026-12-04",
   "sourceName": "Statcounter Global Stats",
   "sourceUrl": "https://gs.statcounter.com/ios-version-market-share/mobile/spain",
   "source": "statcounter",
@@ -20,7 +20,7 @@
   "derivedLicenceName": "CC BY-SA 4.0",
   "derivedLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attributionNote": "",
-  "aiSummary": "In October 2026, iOS 26.6 led ios versions (mobile) in Spain at 49.26% (market share of tracked page views / usage). iOS 26.5 ranked second at 9.82%, followed by iOS 27 at 8.84%.",
+  "aiSummary": "In October 2026, iOS 26.6 led ios versions (mobile) in Spain at 49.26% (market share of tracked page views / usage). iOS 27.0 ranked second at 16.6%, followed by iOS 26.5 at 9.82%.",
   "faqs": [
     {
       "question": "Which item leads ios versions (mobile) in Spain?",
@@ -32,7 +32,7 @@
     },
     {
       "question": "What are the top three for ios versions (mobile) in Spain?",
-      "answer": "iOS 26.6 (49.26%), iOS 26.5 (9.82%), iOS 27 (8.84%) in October 2026."
+      "answer": "iOS 26.6 (49.26%), iOS 27.0 (16.6%), iOS 26.5 (9.82%) in October 2026."
     }
   ],
   "rankings": [
@@ -45,64 +45,64 @@
     },
     {
       "rank": 2,
+      "brand": "iOS 27.0",
+      "sharePercent": 16.6,
+      "yoyChange": null,
+      "highlight": false
+    },
+    {
+      "rank": 3,
       "brand": "iOS 26.5",
       "sharePercent": 9.82,
       "yoyChange": null,
       "highlight": false
     },
     {
-      "rank": 3,
-      "brand": "iOS 27",
-      "sharePercent": 8.84,
-      "yoyChange": null,
-      "highlight": false
-    },
-    {
       "rank": 4,
-      "brand": "iOS 27.0",
-      "sharePercent": 7.76,
-      "yoyChange": null,
-      "highlight": false
-    },
-    {
-      "rank": 5,
       "brand": "iOS 18.7",
       "sharePercent": 6.46,
       "yoyChange": null,
       "highlight": false
     },
     {
-      "rank": 6,
+      "rank": 5,
       "brand": "iOS 26.3",
       "sharePercent": 2.2,
       "yoyChange": null,
       "highlight": false
     },
     {
-      "rank": 7,
+      "rank": 6,
       "brand": "iOS 26.7",
       "sharePercent": 1.77,
       "yoyChange": null,
       "highlight": false
     },
     {
-      "rank": 8,
+      "rank": 7,
       "brand": "iOS 26.2",
       "sharePercent": 1.76,
       "yoyChange": null,
       "highlight": false
     },
     {
-      "rank": 9,
+      "rank": 8,
       "brand": "iOS 18.6",
       "sharePercent": 1.53,
       "yoyChange": null,
       "highlight": false
     },
     {
-      "rank": 10,
+      "rank": 9,
       "brand": "iOS 26.4",
       "sharePercent": 1.34,
+      "yoyChange": null,
+      "highlight": false
+    },
+    {
+      "rank": 10,
+      "brand": "iOS 18.5",
+      "sharePercent": 1.3,
       "yoyChange": null,
       "highlight": false
     }

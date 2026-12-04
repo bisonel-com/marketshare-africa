@@ -9,7 +9,7 @@
   "family": "iOS versions",
   "device": "mobile",
   "period": "October 2026",
-  "lastUpdated": "2026-11-14",
+  "lastUpdated": "2026-12-04",
   "sourceName": "Statcounter Global Stats",
   "sourceUrl": "https://gs.statcounter.com/ios-version-market-share/mobile/philippines",
   "source": "statcounter",
@@ -20,7 +20,7 @@
   "derivedLicenceName": "CC BY-SA 4.0",
   "derivedLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attributionNote": "",
-  "aiSummary": "In October 2026, iOS 26.6 led ios versions (mobile) in Philippines at 34.69% (market share of tracked page views / usage). iOS 18.7 ranked second at 17.74%, followed by iOS 26.5 at 8.12%.",
+  "aiSummary": "In October 2026, iOS 26.6 led ios versions (mobile) in Philippines at 34.69% (market share of tracked page views / usage). iOS 18.7 ranked second at 17.74%, followed by iOS 27.0 at 13.47%.",
   "faqs": [
     {
       "question": "Which item leads ios versions (mobile) in Philippines?",
@@ -32,7 +32,7 @@
     },
     {
       "question": "What are the top three for ios versions (mobile) in Philippines?",
-      "answer": "iOS 26.6 (34.69%), iOS 18.7 (17.74%), iOS 26.5 (8.12%) in October 2026."
+      "answer": "iOS 26.6 (34.69%), iOS 18.7 (17.74%), iOS 27.0 (13.47%) in October 2026."
     }
   ],
   "rankings": [
@@ -52,57 +52,57 @@
     },
     {
       "rank": 3,
+      "brand": "iOS 27.0",
+      "sharePercent": 13.47,
+      "yoyChange": null,
+      "highlight": false
+    },
+    {
+      "rank": 4,
       "brand": "iOS 26.5",
       "sharePercent": 8.12,
       "yoyChange": null,
       "highlight": false
     },
     {
-      "rank": 4,
-      "brand": "iOS 27",
-      "sharePercent": 7.29,
-      "yoyChange": null,
-      "highlight": false
-    },
-    {
       "rank": 5,
-      "brand": "iOS 27.0",
-      "sharePercent": 6.17,
-      "yoyChange": null,
-      "highlight": false
-    },
-    {
-      "rank": 6,
       "brand": "iOS 15.8",
       "sharePercent": 3.06,
       "yoyChange": null,
       "highlight": false
     },
     {
-      "rank": 7,
+      "rank": 6,
       "brand": "iOS 26.2",
       "sharePercent": 2.23,
       "yoyChange": null,
       "highlight": false
     },
     {
-      "rank": 8,
+      "rank": 7,
       "brand": "iOS 26.3",
       "sharePercent": 2.04,
       "yoyChange": null,
       "highlight": false
     },
     {
-      "rank": 9,
+      "rank": 8,
       "brand": "iOS 18.6",
       "sharePercent": 1.95,
       "yoyChange": null,
       "highlight": false
     },
     {
-      "rank": 10,
+      "rank": 9,
       "brand": "iOS 16.7",
       "sharePercent": 1.81,
+      "yoyChange": null,
+      "highlight": false
+    },
+    {
+      "rank": 10,
+      "brand": "iOS 26.7",
+      "sharePercent": 1.65,
       "yoyChange": null,
       "highlight": false
     }

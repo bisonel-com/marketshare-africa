@@ -9,7 +9,7 @@
   "family": "iOS versions",
   "device": "tablet",
   "period": "October 2026",
-  "lastUpdated": "2026-11-14",
+  "lastUpdated": "2026-12-04",
   "sourceName": "Statcounter Global Stats",
   "sourceUrl": "https://gs.statcounter.com/ios-version-market-share/tablet/indonesia",
   "source": "statcounter",
@@ -20,7 +20,7 @@
   "derivedLicenceName": "CC BY-SA 4.0",
   "derivedLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attributionNote": "",
-  "aiSummary": "In October 2026, iOS 26.6 led ios versions (tablet) in Indonesia at 43.33% (market share of tracked page views / usage). iOS 26.5 ranked second at 13.15%, followed by iOS 18.7 at 9.15%.",
+  "aiSummary": "In October 2026, iOS 26.6 led ios versions (tablet) in Indonesia at 43.33% (market share of tracked page views / usage). iOS 26.5 ranked second at 13.15%, followed by iOS 27.0 at 9.28%.",
   "faqs": [
     {
       "question": "Which item leads ios versions (tablet) in Indonesia?",
@@ -32,7 +32,7 @@
     },
     {
       "question": "What are the top three for ios versions (tablet) in Indonesia?",
-      "answer": "iOS 26.6 (43.33%), iOS 26.5 (13.15%), iOS 18.7 (9.15%) in October 2026."
+      "answer": "iOS 26.6 (43.33%), iOS 26.5 (13.15%), iOS 27.0 (9.28%) in October 2026."
     }
   ],
   "rankings": [
@@ -52,15 +52,15 @@
     },
     {
       "rank": 3,
-      "brand": "iOS 18.7",
-      "sharePercent": 9.15,
+      "brand": "iOS 27.0",
+      "sharePercent": 9.28,
       "yoyChange": null,
       "highlight": false
     },
     {
       "rank": 4,
-      "brand": "iOS 27.0",
-      "sharePercent": 8.14,
+      "brand": "iOS 18.7",
+      "sharePercent": 9.15,
       "yoyChange": null,
       "highlight": false
     },

@@ -9,7 +9,7 @@
   "family": "iOS versions",
   "device": "tablet",
   "period": "October 2026",
-  "lastUpdated": "2026-11-14",
+  "lastUpdated": "2026-12-04",
   "sourceName": "Statcounter Global Stats",
   "sourceUrl": "https://gs.statcounter.com/ios-version-market-share/tablet/philippines",
   "source": "statcounter",
@@ -20,7 +20,7 @@
   "derivedLicenceName": "CC BY-SA 4.0",
   "derivedLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attributionNote": "",
-  "aiSummary": "In October 2026, iOS 26.6 led ios versions (tablet) in Philippines at 41.29% (market share of tracked page views / usage). iOS 18.7 ranked second at 8.29%, followed by iOS 27.0 at 8.27%.",
+  "aiSummary": "In October 2026, iOS 26.6 led ios versions (tablet) in Philippines at 41.29% (market share of tracked page views / usage). iOS 27.0 ranked second at 10.48%, followed by iOS 18.7 at 8.29%.",
   "faqs": [
     {
       "question": "Which item leads ios versions (tablet) in Philippines?",
@@ -32,7 +32,7 @@
     },
     {
       "question": "What are the top three for ios versions (tablet) in Philippines?",
-      "answer": "iOS 26.6 (41.29%), iOS 18.7 (8.29%), iOS 27.0 (8.27%) in October 2026."
+      "answer": "iOS 26.6 (41.29%), iOS 27.0 (10.48%), iOS 18.7 (8.29%) in October 2026."
     }
   ],
   "rankings": [
@@ -45,15 +45,15 @@
     },
     {
       "rank": 2,
-      "brand": "iOS 18.7",
-      "sharePercent": 8.29,
+      "brand": "iOS 27.0",
+      "sharePercent": 10.48,
       "yoyChange": null,
       "highlight": false
     },
     {
       "rank": 3,
-      "brand": "iOS 27.0",
-      "sharePercent": 8.27,
+      "brand": "iOS 18.7",
+      "sharePercent": 8.29,
       "yoyChange": null,
       "highlight": false
     },
@@ -101,8 +101,8 @@
     },
     {
       "rank": 10,
-      "brand": "iOS 27",
-      "sharePercent": 2.22,
+      "brand": "iOS 26.2",
+      "sharePercent": 2.04,
       "yoyChange": null,
       "highlight": false
     }

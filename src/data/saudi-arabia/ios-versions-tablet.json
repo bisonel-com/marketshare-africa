@@ -9,7 +9,7 @@
   "family": "iOS versions",
   "device": "tablet",
   "period": "October 2026",
-  "lastUpdated": "2026-11-14",
+  "lastUpdated": "2026-12-04",
   "sourceName": "Statcounter Global Stats",
   "sourceUrl": "https://gs.statcounter.com/ios-version-market-share/tablet/saudi-arabia",
   "source": "statcounter",
@@ -20,7 +20,7 @@
   "derivedLicenceName": "CC BY-SA 4.0",
   "derivedLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attributionNote": "",
-  "aiSummary": "In October 2026, iOS 26.6 led ios versions (tablet) in Saudi Arabia at 38.59% (market share of tracked page views / usage). iOS 18.7 ranked second at 11.24%, followed by iOS 26.5 at 9.96%.",
+  "aiSummary": "In October 2026, iOS 26.6 led ios versions (tablet) in Saudi Arabia at 38.59% (market share of tracked page views / usage). iOS 18.7 ranked second at 11.24%, followed by iOS 27.0 at 11.03%.",
   "faqs": [
     {
       "question": "Which item leads ios versions (tablet) in Saudi Arabia?",
@@ -32,7 +32,7 @@
     },
     {
       "question": "What are the top three for ios versions (tablet) in Saudi Arabia?",
-      "answer": "iOS 26.6 (38.59%), iOS 18.7 (11.24%), iOS 26.5 (9.96%) in October 2026."
+      "answer": "iOS 26.6 (38.59%), iOS 18.7 (11.24%), iOS 27.0 (11.03%) in October 2026."
     }
   ],
   "rankings": [
@@ -52,15 +52,15 @@
     },
     {
       "rank": 3,
-      "brand": "iOS 26.5",
-      "sharePercent": 9.96,
+      "brand": "iOS 27.0",
+      "sharePercent": 11.03,
       "yoyChange": null,
       "highlight": false
     },
     {
       "rank": 4,
-      "brand": "iOS 27.0",
-      "sharePercent": 9.01,
+      "brand": "iOS 26.5",
+      "sharePercent": 9.96,
       "yoyChange": null,
       "highlight": false
     },
@@ -87,22 +87,22 @@
     },
     {
       "rank": 8,
-      "brand": "iOS 27",
-      "sharePercent": 2.01,
-      "yoyChange": null,
-      "highlight": false
-    },
-    {
-      "rank": 9,
       "brand": "iOS 26.2",
       "sharePercent": 1.77,
       "yoyChange": null,
       "highlight": false
     },
     {
-      "rank": 10,
+      "rank": 9,
       "brand": "iOS 26.3",
       "sharePercent": 1.54,
+      "yoyChange": null,
+      "highlight": false
+    },
+    {
+      "rank": 10,
+      "brand": "iOS 26.4",
+      "sharePercent": 1.41,
       "yoyChange": null,
       "highlight": false
     }

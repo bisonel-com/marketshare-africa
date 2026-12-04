@@ -9,7 +9,7 @@
   "family": "iOS versions",
   "device": "tablet",
   "period": "October 2026",
-  "lastUpdated": "2026-11-14",
+  "lastUpdated": "2026-12-04",
   "sourceName": "Statcounter Global Stats",
   "sourceUrl": "https://gs.statcounter.com/ios-version-market-share/tablet",
   "source": "statcounter",
@@ -20,7 +20,7 @@
   "derivedLicenceName": "CC BY-SA 4.0",
   "derivedLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attributionNote": "",
-  "aiSummary": "In October 2026, iOS 26.6 led ios versions (tablet) in Worldwide at 38.74% (market share of tracked page views / usage). iOS 18.7 ranked second at 9.88%, followed by iOS 27.0 at 9.87%.",
+  "aiSummary": "In October 2026, iOS 26.6 led ios versions (tablet) in Worldwide at 38.74% (market share of tracked page views / usage). iOS 27.0 ranked second at 12.23%, followed by iOS 18.7 at 9.88%.",
   "faqs": [
     {
       "question": "Which item leads ios versions (tablet) in Worldwide?",
@@ -32,7 +32,7 @@
     },
     {
       "question": "What are the top three for ios versions (tablet) in Worldwide?",
-      "answer": "iOS 26.6 (38.74%), iOS 18.7 (9.88%), iOS 27.0 (9.87%) in October 2026."
+      "answer": "iOS 26.6 (38.74%), iOS 27.0 (12.23%), iOS 18.7 (9.88%) in October 2026."
     }
   ],
   "rankings": [
@@ -45,15 +45,15 @@
     },
     {
       "rank": 2,
-      "brand": "iOS 18.7",
-      "sharePercent": 9.88,
+      "brand": "iOS 27.0",
+      "sharePercent": 12.23,
       "yoyChange": null,
       "highlight": false
     },
     {
       "rank": 3,
-      "brand": "iOS 27.0",
-      "sharePercent": 9.87,
+      "brand": "iOS 18.7",
+      "sharePercent": 9.88,
       "yoyChange": null,
       "highlight": false
     },
@@ -101,8 +101,8 @@
     },
     {
       "rank": 10,
-      "brand": "iOS 27",
-      "sharePercent": 2.36,
+      "brand": "iOS 10.3",
+      "sharePercent": 1.36,
       "yoyChange": null,
       "highlight": false
     }
